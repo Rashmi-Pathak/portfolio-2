@@ -2020,6 +2020,127 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
     ],
     closingLine: "Home-cooked food delivery built around chef profiles and full-stack order flows.",
+    nextProjectSlug: "design-portfolio",
+  },
+  {
+    slug: "design-portfolio",
+    index: "17",
+    name: "DESIGN PORTFOLIO",
+    subtitle: "INTERACTIVE 3D WEBGL HALLWAY & ROOM EXPERIENCE",
+    shortDescription:
+      "Interactive 3D WebGL hallway where each door opens into dedicated Gallery, Studio, About, and Contact rooms.",
+    shortStack: ["REACT 19", "THREE.JS", "R3F", "GSAP"],
+    summary:
+      "An interactive 3D WebGL UI/UX portfolio built around an infinite architectural hallway where each door opens into a distinct spatial room — Gallery, Studio, About, and Contact — engineered for 60fps performance across device tiers.",
+    category: "3D WEBGL & UI/UX",
+    role: "Personal project",
+    stack: [
+      "React 19",
+      "Three.js 0.182",
+      "React Three Fiber 9.4",
+      "@react-three/drei",
+      "@react-three/postprocessing",
+      "GSAP 3.14",
+      "OGL",
+      "React Router DOM 7",
+      "Vite 7",
+    ],
+    repositoryUrl: "https://github.com/Rashmi-Pathak/Design-Portfolio",
+    liveUrl: "https://surabhichaudhary.vercel.app/",
+    coverVariant: "black",
+    motif: "author",
+    theme: {
+      bg: "#0b0b0d",
+      surface: "#15151a",
+      text: "#f4f1ea",
+      muted: "#a1a1aa",
+      accent: "#e03a3e",
+      accentSecondary: "#d69e54",
+      border: "rgba(224, 58, 62, 0.3)",
+    },
+    heroMedia: {
+      type: "schematic",
+      alt: "Illustrative 3D WebGL hallway and room transition architecture for Design Portfolio",
+      caption:
+        "Illustrative schematic — Infinite hallway manager opening into Gallery, Studio, About, and Contact 3D rooms.",
+      isIllustration: true,
+    },
+    overview: {
+      whatItIs:
+        "An interactive 3D spatial portfolio where visitors walk through an infinite WebGL hallway and open doors into dedicated 3D rooms.",
+      whoItIsFor:
+        "Visitors and recruiters exploring spatial UI/UX storytelling, 3D room transitions, and WebGL engineering.",
+      whatMakesItDifferent:
+        "Pairs an infinite hallway manager with async shader warmup (`gl.compileAsync`), baked global tinting, ref-based animation updates bypassing React `setState`, and adaptive device-tier `dpr` scaling.",
+    },
+    problemHeading: "Spatial 3D storytelling without frame drops",
+    problem:
+      "Rich WebGL portfolios with hundreds of textures and multi-room scenes often stall on shader compilation, real-time shadow passes, and React re-renders on mid-range hardware.",
+    approach:
+      "Built on React Three Fiber and GSAP with a hidden `RoomWarmup` Suspense boundary calling `gl.compileAsync`, pre-baked global color tinting instead of expensive real-time shadow maps, direct `ref.current.style` loader updates, and an `sr-only-seo` semantic DOM layer.",
+    sections: [
+      {
+        num: "01",
+        title: "INFINITE HALLWAY & DOOR TRANSITIONS",
+        tag: "SPATIAL NAVIGATION",
+        summary:
+          "Navigates seamlessly through a 3D corridor where each door opens into dedicated Gallery, Studio, About, and Contact rooms.",
+      },
+      {
+        num: "02",
+        title: "ASYNC SHADER WARMUP",
+        tag: "GL.COMPILEASYNC",
+        summary:
+          "Pre-compiles complex Three.js materials inside a hidden RoomWarmup Suspense boundary to prevent frame hitches when entering rooms.",
+      },
+      {
+        num: "03",
+        title: "BAKED TINTING & REF-BASED LOADER",
+        tag: "60FPS OPTIMIZATION",
+        summary:
+          "Replaces real-time shadow maps with baked global tint textures and updates SVG preloader progress directly via DOM refs.",
+      },
+      {
+        num: "04",
+        title: "ADAPTIVE DEVICE TIERING & SEO",
+        tag: "DPR & SR-ONLY-SEO",
+        summary:
+          "Reads `navigator.deviceMemory`, hardware concurrency, and viewport size to tune WebGL `dpr` while exposing semantic content via `sr-only-seo`.",
+      },
+    ],
+    architectureTitle: "App.jsx → SceneProvider → Infinite Hallway → 4 Spatial Rooms",
+    architectureNodes: [
+      {
+        step: "01",
+        label: "SCENE PROVIDER",
+        detail: "Adaptive Device Tiering · Texture & GLTF Preloading",
+      },
+      {
+        step: "02",
+        label: "ROOM WARMUP",
+        detail: "Hidden Suspense Boundary · gl.compileAsync Shader Precompile",
+      },
+      {
+        step: "03",
+        label: "HALLWAY MANAGER",
+        detail: "GSAP 3.14 Camera & Door Open Choreography",
+      },
+      {
+        step: "04",
+        label: "4 SPATIAL ROOMS",
+        detail: "Gallery · Studio · About · Contact + sr-only-seo DOM",
+      },
+    ],
+    gallery: [
+      {
+        type: "schematic",
+        alt: "Illustrative scene architecture of Design Portfolio 3D hallway and rooms",
+        caption:
+          "Illustrative diagram — R3F Canvas, Experience, RoomWarmup, and Infinite Hallway room architecture.",
+        isIllustration: true,
+      },
+    ],
+    closingLine: "Interactive 3D WebGL hallway and spatial room architecture tuned for 60fps.",
     nextProjectSlug: "veridex",
   },
 ];

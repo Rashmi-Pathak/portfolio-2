@@ -61,6 +61,7 @@ Every volume in the archive has its own statically generated Next.js route (`/wo
 | `14` | **ATTENDLINK** | Haversine Geofenced Classroom Attendance Verification & PDF/CSV Export | [Live ↗](https://attendlink.vercel.app/) | [GitHub ↗](https://github.com/Rashmi-Pathak/AttendLink) |
 | `15` | **OBSIDIAN** | Real-Time Technology Intelligence across 15 Clusters & 16 Live APIs | [Live ↗](https://obsidian-lilac-mu.vercel.app/) | [GitHub ↗](https://github.com/Rashmi-Pathak/obsidian-) |
 | `16` | **GHAR KA TASTE** | Full-Stack Home-Cooked Food Delivery with Chef Profiles (React + LibSQL) | [Live ↗](https://ghar-ka-taste-sooty.vercel.app/) | [GitHub ↗](https://github.com/Rashmi-Pathak/ghar-ka-taste) |
+| `17` | **DESIGN PORTFOLIO** | Interactive 3D WebGL Hallway & Spatial Rooms (R3F + Three.js + GSAP) | [Live ↗](https://surabhichaudhary.vercel.app/) | [GitHub ↗](https://github.com/Rashmi-Pathak/Design-Portfolio) |
 
 ---
 

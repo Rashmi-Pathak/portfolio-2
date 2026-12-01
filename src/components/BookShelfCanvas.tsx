@@ -24,6 +24,7 @@ const SHELF_STAGGER = [
   { y: 0.015, z: -0.01, rotZ: 0.0 },
   { y: -0.02, z: 0.02, rotZ: 0.03 },
   { y: 0.01, z: 0.0, rotZ: 0.0 },
+  { y: -0.02, z: 0.02, rotZ: 0.025 },
   { y: -0.01, z: 0.03, rotZ: -0.15 },
 ];
 
@@ -80,7 +81,7 @@ function BookMeshInstance({
   const center = (total - 1) / 2;
   const stagger = SHELF_STAGGER[index % SHELF_STAGGER.length];
 
-  const baseX = (index - center) * 0.195 + (index === total - 1 ? 0.04 : 0);
+  const baseX = (index - center) * 0.185 + (index === total - 1 ? 0.04 : 0);
   const baseY = isActive ? 0.04 : stagger.y;
   const baseZ = isActive ? 0.78 : stagger.z;
   const baseRotY = isActive
@@ -117,7 +118,7 @@ function BookMeshInstance({
       ref={groupRef}
       position={[baseX, baseY, baseZ]}
       rotation={[0, baseRotY, baseRotZ]}
-      scale={4.8}
+      scale={4.6}
       onClick={(e) => {
         e.stopPropagation();
         onHover(isActive ? null : index);
@@ -217,7 +218,7 @@ export function BookShelfCanvas({
         frameloop={inView ? "always" : "never"}
         dpr={[1, 1.5]}
         gl={{ antialias: true, powerPreference: "high-performance" }}
-        camera={{ position: [0.05, 0.22, 4.45], fov: 38 }}
+        camera={{ position: [0.05, 0.22, 4.6], fov: 38 }}
         className="h-full w-full"
         onPointerLeave={() => onHoverIndex(null)}
       >

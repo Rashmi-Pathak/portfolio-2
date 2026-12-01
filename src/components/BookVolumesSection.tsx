@@ -93,7 +93,7 @@ export function BookVolumesSection() {
         <div className="grid grid-cols-1 items-end gap-6 border-b-[1.5px] border-[var(--ink)] pb-4 lg:grid-cols-12">
           <div className="pb-4 lg:col-span-5">
             <p className="font-mono-tech text-[11px] tracking-[0.2em] text-[var(--accent)] uppercase">
-              // CHAPTER 03 — PROJECT VOLUMES · 16 VOLUMES
+              // CHAPTER 03 — PROJECT VOLUMES · 17 VOLUMES
             </p>
             <h2 className="font-editorial mt-2 text-4xl leading-[1.03] text-[var(--ink)] not-italic sm:text-5xl lg:text-[3.75rem]">
               <span className="not-italic">Every project as a volume.</span>{" "}
